@@ -21,10 +21,15 @@ I'm a passionate **Senior Software Engineer** with 15+ years of experience in **
 
 - 🌱 Currently expanding with: Programming (Python, Data & ML, Java), Reading, music and sports
 - 🔭 Working on: Music Database Project, Tour Planner, Strudel Music Programming
-- 💻🌍 Programming Languages: Python, Java, Typsecript & Javascript, SQL
+- 💻🌍 Programming Languages: Python, Java, Typsecript & Javascript, SQL etc. (see below)
 - 🧍🌍 Human Languages: English, French (limited proficiency), Spanish (limited proficiency)
 <!-- - 📖 Reading: Algorithms of Oppression (by Safiya Umoja Noble) -->
 <!--- ⚡ Fun fact: **[a fun fact about yourself]** -->
+
+
+### Get in Touch 📬
+- **LinkedIn:** www.linkedin.com/in/ellis-yarboi
+
 
 
 
@@ -44,26 +49,28 @@ I'm a passionate **Senior Software Engineer** with 15+ years of experience in **
 
 
 
+## Featured Projects 💻
+
+### [Strudel REPL Music Files](https://github.com/EKYarboi64/Strudel-Projects)
+**Strudel** is a production space that enables live coding as a means of generating music. It uses a Javascript-based library set and REPL suite to manipulate audio in a configurable time cycle.
+
+<img width="640" height="360" alt="Strudel Screenshot" src="https://github.com/user-attachments/assets/d9440f87-00b6-4be3-9578-16cce6e8e5e4" />
+
+
+The files contained in [this repo](https://github.com/EKYarboi64/Strudel-Projects) are some of my live music coding examples I've done over time. These attempts are an unorthodox way of practicing my programming & flexible thinking, both skills to keep sharpened for rapid debugging in critical situations. It's also just been an all-around fun personal exploration of a music production tool and of how technology can enhance your creative flow & output.
 
 
 <!--
-
-## Featured Projects 💻
-
-### [Project 1 Title](project_1_link)
+### SPLALO (project_1_link)
 
 ![Project 1 Screenshot](project_1_screenshot_url)
 
+SPLALO: Java-based audio processing program aimed at recording and transcribing live instrumentation from a single harmonic instrument into sheet music. Uses mathematical pitch recognition algorithms, intuitive pattern recognition for timing and custom UIs. 
+
 **[Project 1 Title]** is a **[brief project description]** built with **[technologies used]**. This project demonstrates my ability to **[skills demonstrated by the project]**. You can check out the repository [here](project_1_repository_link).
 
-### [Project 2 Title](project_2_link)
-
-![Project 2 Screenshot](project_2_screenshot_url)
 
 **[Project 2 Title]** is a **[brief project description]** built with **[technologies used]**. This project showcases my skills in **[skills demonstrated by the project]**. You can check out the repository [here](project_2_repository_link).
-
-## Get in Touch 📬
-- [![LinkedIn Icon](https://skillicons.dev/icons?i=linkedin)](https://skillicons.dev) **LinkedIn: **www.linkedin.com/in/ellis-yarboi
 
 
 
