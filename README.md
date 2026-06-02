@@ -5,6 +5,7 @@
 
 I always considered myself a creative & versatile software engineer.. sometimes calling myself a "Creative Technologist", but really what do any of those titles mean?
 Really I enjoy solving problems with technology, sometimes those problems require novel approaches and other times they are problems in creative fields; in either case I enjoy exploring the borders and overlaps of technical & creative interests, and I'm hoping to use this as a space to store some of those explorations
+<br>
 
 
 <!--
@@ -20,10 +21,11 @@ I'm a passionate **Senior Software Engineer** with 15+ years of experience in **
 
 
 - 🌱 Currently expanding with: Programming (Python, Data & ML, Java), Reading, music and sports
-- 🔭 Working on: Music Database Project, Tour Planner, Strudel Music Programming
+- 🔭 Working on: Tour Planner, Strudel Music Programming, Sankofa Music Database Project
 - 💻🌍 Programming Languages: Python, Java, Typsecript & Javascript, SQL etc. (see below)
 - 🧍🌍 Human Languages: English, French (limited proficiency), Spanish (limited proficiency)
 <!-- - 📖 Reading: Algorithms of Oppression (by Safiya Umoja Noble) -->
+
 <!--- ⚡ Fun fact: **[a fun fact about yourself]** -->
 
 
@@ -51,13 +53,22 @@ I'm a passionate **Senior Software Engineer** with 15+ years of experience in **
 
 ## Featured Projects 💻
 
+
+### [Tour Planner Application](https://github.com/EKYarboi64/TourPlanner-Backend)
+Application used to find, plot and organize a tour path for artists based on fanbase’s listening data, venue bookings/availability and transportation options.
+Utilizes Python, Node.js, React, PostgreSQL and various APIs for geoplotting and retrieving music & venue data
+
+<br><br>
+
 ### [Strudel REPL Music Files](https://github.com/EKYarboi64/Strudel-Projects)
 **Strudel** is a production space that enables live coding as a means of generating music. It uses a Javascript-based library set and REPL suite to manipulate audio in a configurable time cycle.
 
 <img width="640" height="360" alt="Strudel Screenshot" src="https://github.com/user-attachments/assets/d9440f87-00b6-4be3-9578-16cce6e8e5e4" />
 
-
+<br>
 The files contained in [this repo](https://github.com/EKYarboi64/Strudel-Projects) are some of my live music coding examples I've done over time. These attempts are an unorthodox way of practicing my programming & flexible thinking, both skills to keep sharpened for rapid debugging in critical situations. It's also just been an all-around fun personal exploration of a music production tool and of how technology can enhance your creative flow & output.
+
+
 
 
 <!--
