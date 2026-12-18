@@ -66,7 +66,7 @@ Utilizes Python, Node.js, React, PostgreSQL and various APIs for geoplotting and
 <img width="640" height="360" alt="Strudel Screenshot" src="https://github.com/user-attachments/assets/d9440f87-00b6-4be3-9578-16cce6e8e5e4" />
 
 <br>
-The files contained in [this repo](https://github.com/EKYarboi64/Strudel-Projects) are some of my live music coding examples I've done over time. These attempts are an unorthodox way of practicing my programming & flexible thinking, both skills to keep sharpened for rapid debugging in critical situations. It's also just been an all-around fun personal exploration of a music production tool and of how technology can enhance your creative flow & output.
+The files contained in this repo are some of my live music coding examples I've done over time. These attempts are an unorthodox way of practicing my programming & flexible thinking, both skills to keep sharpened for rapid debugging in critical situations. It's also just been an all-around fun personal exploration of a music production tool and of how technology can enhance your creative flow & output.
 
 
 
